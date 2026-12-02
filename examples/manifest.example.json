@@ -1,0 +1,19 @@
+{
+  "video": "/abs/path/to/your-video.mp4",
+  "cover3x4": "/abs/path/to/cover_3x4.png",
+  "cover4x3": "/abs/path/to/cover_4x3.png",
+  "verifyDir": "/tmp/yuuhann-distributor",
+  "douyin": {
+    "title": "用4种技术栈画同一只小猫！AI做视频到底该选哪个底层工具？",
+    "body": "",
+    "topics": ["AI新星计划", "vibecoding大赏", "ai", "ai视频", "threejs"],
+    "collection": ""
+  },
+  "xhs": {
+    "title": "AI画小猫🐱4种渲染技术差距也太大了",
+    "body": "同样用 AI 写代码做视频，为什么有人像 PPT，有人却像动画电影？\n用同一只喝咖啡的小猫，一口气实测了 4 种热门渲染技术栈，选型清单直接参考👇\n\n🎨 Python：算法逐帧算像素，适合手绘感与数学可视化，但复杂镜头偏慢\n⚡ Motion Canvas / Remotion：把视频当网页组件写，最适合科普教程和批量动效\n🧊 Three.js：WebGL 浏览器实时 3D，秒级预览且支持鼠标交互\n🎬 Blender：电影级绒毛材质与光影上限最高，代价是最吃算力",
+    "topics": ["AI视频", "VibeCoding", "AI工具", "Blender", "Threejs", "独立开发", "效率神器"],
+    "original": true,
+    "coverRatio": "3:4"
+  }
+}
